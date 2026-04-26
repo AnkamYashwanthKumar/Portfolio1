@@ -68,7 +68,7 @@ export function Hero() {
           COLLECTION '26
         </div>
         <h1 className="name-reveal text-6xl md:text-8xl lg:text-9xl font-display italic leading-[0.9] tracking-tight text-text-primary mb-6">
-          Ankam Yashwanth
+          Ankam YashwanthKumar
         </h1>
         <div className="blur-in text-xl md:text-2xl text-text-primary/90 mb-6">
           A{" "}
